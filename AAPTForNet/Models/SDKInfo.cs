@@ -85,7 +85,7 @@ namespace AAPTForNet.Models {
             "14",
             "15",
             "16",
-            "16",
+            "17",    // API level 37
         };
 
         public string APILever { get; }
